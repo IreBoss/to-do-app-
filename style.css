@@ -1,0 +1,42 @@
+body {
+  background-color: antiquewhite;
+  margin: 20px;
+}
+
+#my-input {
+  font-size: 35px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: maroon;
+border: 1px solid maroon;
+border-radius: 6px;
+padding: 20px;
+}
+li {
+  list-style-type:decimal;
+    font-size: 50px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+margin: 20px;
+
+}
+
+
+button {
+  font-size: 25px;
+  color: white;
+  background-color: rgb(219, 91, 91);
+  padding: 15px;
+  margin: 20px;
+cursor: pointer;
+}
+
+button:hover {
+  background-color: brown;
+}
+button:active {
+  background-color: maroon;
+}
+.completed {
+text-decoration: line-through;
+color: gray;
+opacity: 0.6;
+}
